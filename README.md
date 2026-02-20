@@ -6,7 +6,7 @@ Currently focused on developing neuro-ai interfaces that could redefine how huma
 
 Before neurotech, I studied neuroscience across UofT, Harvard, & MIT, led research teams, and spent nights building experimental hardware in my apartment. I believe the best work comes from first-principles thinking, relentless iteration, and the willingness to be uncomfortable.
 
-shoot me a message @hiteyjitg on X, or linkedin.com/in/hiteyjit if you're share the vision and want to talk!
+shoot me a message @hiteyjitg on X, or [hiteyjit](/https://linkedin.com/in/hiteyjit) on Linkedin if you're share the vision and want to talk!
 
 cheers,
 h
